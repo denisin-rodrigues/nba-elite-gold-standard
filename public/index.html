@@ -193,45 +193,99 @@
     </section>
 
     <!-- Footer -->
-    <footer class="section-padding" style="background: #050505; border-top: 1px solid var(--color-hairline); position: relative;">
-        <div class="container">
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem; margin-bottom: 8rem;">
+    <footer class="footer-brutal">
+        <!-- Footer CTA Band -->
+        <div class="footer-cta-band">
+            <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
                 <div>
-                    <img src="assets/images/logo.png" alt="NBA Elite" style="width: 80px; margin-bottom: 2rem;">
-                    <p class="text-muted" style="font-size: 0.9rem;">O padrão ouro do basquete mundial. Desde 2026 redefinindo o que significa ser uma lenda.</p>
+                    <h3 style="font-size: clamp(1.5rem, 4vw, 3rem); color: #fff; margin-bottom: 0.5rem;">ENTRE PARA O ELITE CLUB</h3>
+                    <p style="color: rgba(255,255,255,0.5); font-size: 0.9rem;">Drops exclusivos. Acesso antecipado. Só para membros.</p>
                 </div>
-                <div>
-                    <h4 style="color: var(--color-primary); margin-bottom: 2rem;">Produtos</h4>
-                    <ul style="list-style: none; padding: 0;">
-                        <li style="margin-bottom: 1rem;"><a href="#" class="footer-link">Calçados</a></li>
-                        <li style="margin-bottom: 1rem;"><a href="#" class="footer-link">Vestuário</a></li>
-                        <li style="margin-bottom: 1rem;"><a href="#" class="footer-link">Acessórios</a></li>
-                    </ul>
+                <div class="footer-email-box">
+                    <input type="email" placeholder="seu@email.com" aria-label="Email para newsletter" class="footer-email-input">
+                    <button class="footer-email-btn">ENTRAR →</button>
                 </div>
-                <div>
-                    <h4 style="color: var(--color-primary); margin-bottom: 2rem;">Suporte</h4>
-                    <ul style="list-style: none; padding: 0;">
-                        <li style="margin-bottom: 1rem;"><a href="#" class="footer-link">Rastreamento</a></li>
-                        <li style="margin-bottom: 1rem;"><a href="#" class="footer-link">Devoluções</a></li>
-                        <li style="margin-bottom: 1rem;"><a href="#" class="footer-link">Contato</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 style="color: var(--color-primary); margin-bottom: 2rem;">Newsletter</h4>
-                    <p class="text-muted" style="font-size: 0.9rem; margin-bottom: 1.5rem;">Receba acesso antecipado a drops exclusivos.</p>
-                    <div style="display: flex; border-bottom: 1px solid var(--color-hairline); padding-bottom: 0.5rem;">
-                        <input type="email" placeholder="Seu e-mail" style="background: none; border: none; color: #fff; flex-grow: 1; font-family: var(--font-body); outline: none;">
-                        <button style="background: none; border: none; color: var(--color-primary); cursor: pointer; font-family: var(--font-label);">JOIN</button>
+            </div>
+        </div>
+
+        <!-- Footer Main Grid -->
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Col 1: Brand -->
+                    <div class="footer-col footer-col-brand">
+                        <img src="assets/images/logo.png" alt="NBA Elite" class="footer-logo">
+                        <p class="footer-desc">O padrão ouro do basquete mundial. Desde 2026 redefinindo o que significa vestir a lenda.</p>
+                        <div class="footer-social">
+                            <a href="#" class="footer-social-icon" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                            </a>
+                            <a href="#" class="footer-social-icon" aria-label="Twitter">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l6.5 8L4 20h2l5.5-6.8L16 20h4l-7-8.5L19.5 4H18l-5 6.2L9 4H4z"/></svg>
+                            </a>
+                            <a href="#" class="footer-social-icon" aria-label="YouTube">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="4"/><polygon points="10,8 16,12 10,16" fill="currentColor" stroke="none"/></svg>
+                            </a>
+                            <a href="#" class="footer-social-icon" aria-label="TikTok">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Col 2: Loja -->
+                    <div class="footer-col">
+                        <h5 class="footer-heading">LOJA</h5>
+                        <ul class="footer-list">
+                            <li><a href="#" class="footer-link">Calçados Elite</a></li>
+                            <li><a href="#" class="footer-link">Jerseys Pro</a></li>
+                            <li><a href="#" class="footer-link">Acessórios</a></li>
+                            <li><a href="#" class="footer-link">Coleção Gold</a></li>
+                            <li><a href="#" class="footer-link">Lançamentos</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 3: Suporte -->
+                    <div class="footer-col">
+                        <h5 class="footer-heading">SUPORTE</h5>
+                        <ul class="footer-list">
+                            <li><a href="#" class="footer-link">Rastrear Pedido</a></li>
+                            <li><a href="#" class="footer-link">Trocas & Devoluções</a></li>
+                            <li><a href="#" class="footer-link">Guia de Tamanhos</a></li>
+                            <li><a href="#" class="footer-link">FAQ</a></li>
+                            <li><a href="#" class="footer-link">Fale Conosco</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 4: Empresa -->
+                    <div class="footer-col">
+                        <h5 class="footer-heading">EMPRESA</h5>
+                        <ul class="footer-list">
+                            <li><a href="#" class="footer-link">Sobre a NBA Elite</a></li>
+                            <li><a href="#" class="footer-link">Carreiras</a></li>
+                            <li><a href="#" class="footer-link">Imprensa</a></li>
+                            <li><a href="#" class="footer-link">Sustentabilidade</a></li>
+                            <li><a href="#" class="footer-link">Programa de Afiliados</a></li>
+                        </ul>
                     </div>
                 </div>
             </div>
-            <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 4rem; border-top: 1px solid var(--color-hairline); flex-wrap: wrap; gap: 2rem;">
-                <h2 style="font-size: clamp(2rem, 10vw, 8rem); color: rgba(255,255,255,0.03); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); pointer-events: none; white-space: nowrap;">THE GOLD STANDARD</h2>
-                <p class="text-muted" style="font-size: 0.8rem;">© 2026 NBA ELITE SERIES. ALL RIGHTS RESERVED.</p>
+        </div>
+
+        <!-- Footer Monumental Headline -->
+        <div class="footer-monument">
+            <div class="container">
+                <h2 class="footer-monument-text">THE GOLD STANDARD</h2>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <p style="font-size: 0.75rem; color: rgba(255,255,255,0.3);">© 2026 NBA ELITE SERIES. ALL RIGHTS RESERVED.</p>
                 <div style="display: flex; gap: 2rem;">
-                    <a href="#" class="footer-link">INSTAGRAM</a>
-                    <a href="#" class="footer-link">TWITTER</a>
-                    <a href="#" class="footer-link">YOUTUBE</a>
+                    <a href="#" class="footer-legal-link">Privacidade</a>
+                    <a href="#" class="footer-legal-link">Termos</a>
+                    <a href="#" class="footer-legal-link">Cookies</a>
                 </div>
             </div>
         </div>
