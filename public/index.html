@@ -92,6 +92,76 @@
         <h2 class="variable-font-trigger" data-splitting="chars" style="font-size: clamp(4rem, 15vw, 12rem); color: var(--color-primary); font-family: var(--font-display);">LEGADO ETERNO</h2>
     </section>
 
+    <!-- Animated Beam Section -->
+    <section class="section-padding beam-section" id="integrations">
+        <div class="container" style="text-align: center;">
+            <h2 class="clamp-title" style="color: var(--color-primary); margin-bottom: 1.5rem;">ECOSSISTEMA ELITE</h2>
+            <p class="text-muted" style="margin: 0 auto 6rem; max-width: 500px;">Tecnologia, design e performance integrados em uma única plataforma para atletas de elite.</p>
+        </div>
+        <div class="beam-container">
+            <svg class="beam-svg" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Beam paths from center to nodes -->
+                <path class="beam-path" d="M400,200 C300,200 200,80 120,80" />
+                <path class="beam-path" d="M400,200 C500,200 600,80 680,80" />
+                <path class="beam-path" d="M400,200 C300,200 200,320 120,320" />
+                <path class="beam-path" d="M400,200 C500,200 600,320 680,320" />
+                <path class="beam-path" d="M400,200 C400,120 400,40 400,40" />
+                <path class="beam-path" d="M400,200 C400,280 400,360 400,360" />
+
+                <!-- Animated beams (glowing dots traveling along paths) -->
+                <circle class="beam-dot beam-dot-1" r="6">
+                    <animateMotion dur="2.5s" repeatCount="indefinite" path="M400,200 C300,200 200,80 120,80" />
+                </circle>
+                <circle class="beam-dot beam-dot-2" r="6">
+                    <animateMotion dur="3s" repeatCount="indefinite" path="M400,200 C500,200 600,80 680,80" />
+                </circle>
+                <circle class="beam-dot beam-dot-3" r="6">
+                    <animateMotion dur="2.8s" repeatCount="indefinite" path="M400,200 C300,200 200,320 120,320" />
+                </circle>
+                <circle class="beam-dot beam-dot-4" r="6">
+                    <animateMotion dur="3.2s" repeatCount="indefinite" path="M400,200 C500,200 600,320 680,320" />
+                </circle>
+                <circle class="beam-dot beam-dot-5" r="6">
+                    <animateMotion dur="2.2s" repeatCount="indefinite" path="M400,200 C400,120 400,40 400,40" />
+                </circle>
+                <circle class="beam-dot beam-dot-6" r="6">
+                    <animateMotion dur="2.6s" repeatCount="indefinite" path="M400,200 C400,280 400,360 400,360" />
+                </circle>
+            </svg>
+
+            <!-- Center Node -->
+            <div class="beam-node beam-node-center">
+                <span style="font-size: 2rem;">🏀</span>
+            </div>
+
+            <!-- Outer Nodes -->
+            <div class="beam-node beam-node-1">
+                <span class="beam-icon">⚡</span>
+                <span class="beam-label">PERFORMANCE</span>
+            </div>
+            <div class="beam-node beam-node-2">
+                <span class="beam-icon">🎨</span>
+                <span class="beam-label">DESIGN</span>
+            </div>
+            <div class="beam-node beam-node-3">
+                <span class="beam-icon">🔬</span>
+                <span class="beam-label">TECNOLOGIA</span>
+            </div>
+            <div class="beam-node beam-node-4">
+                <span class="beam-icon">🌍</span>
+                <span class="beam-label">GLOBAL</span>
+            </div>
+            <div class="beam-node beam-node-5">
+                <span class="beam-icon">👟</span>
+                <span class="beam-label">INOVAÇÃO</span>
+            </div>
+            <div class="beam-node beam-node-6">
+                <span class="beam-icon">🏆</span>
+                <span class="beam-label">LEGADO</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Products Section -->
     <section class="products-section" id="products">
         <div class="container" style="padding: 6rem 0; text-align: center;">
