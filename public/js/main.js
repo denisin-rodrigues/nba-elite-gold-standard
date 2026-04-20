@@ -134,6 +134,7 @@ function initHeroCanvas() {
 
 // --- CORE ANIMATIONS ---
 function initAnimations() {
+    Splitting();
     initHeroCanvas();
 
     if (prefersReducedMotion) return;
