@@ -71,8 +71,10 @@ function initHeroCanvas() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         
         // Scale and opacity logic based on scroll progress
-        const scale = 1 + progress * 0.5;
-        const opacity = 1 - progress * 0.5;
+        // Image stays fully visible for first 60%, then fades in last 40%
+        const scale = 1 + progress * 0.3;
+        const fadeStart = 0.6;
+        const opacity = progress < fadeStart ? 1 : 1 - ((progress - fadeStart) / (1 - fadeStart));
         
         const w = window.innerWidth;
         const h = window.innerHeight;
